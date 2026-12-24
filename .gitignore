@@ -1,0 +1,10 @@
+
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+.vscode/
+
+output/Management_KPI_Dashboard.xlsx
+output/Management_KPI_Dashboard_Old_Backup.xlsx

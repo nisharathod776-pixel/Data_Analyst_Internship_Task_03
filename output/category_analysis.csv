@@ -1,0 +1,5 @@
+category,total_transactions,returned_transactions,net_sales,total_cost,gross_profit,gross_margin,return_rate
+Accessories,113,11,155730.0,102278.34,53451.66,34.32,9.73
+Electronics,129,13,180580.0,116440.01,64139.99,35.52,10.08
+Home,125,8,190450.0,121843.82,68606.18,36.02,6.4
+Office,116,7,172420.0,113954.95,58465.05,33.91,6.03

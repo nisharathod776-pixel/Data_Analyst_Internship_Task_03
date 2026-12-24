@@ -1,0 +1,5 @@
+KPI,Task_02_Expected,Task_03_Observed,Difference,Status
+Net Sales,699180.0,699180.0,0.0,PASS
+Gross Profit,244662.88,244662.88,0.0,PASS
+Gross Margin,34.99,34.99,0.0,PASS
+Return Rate,8.07,8.07,0.0,PASS
