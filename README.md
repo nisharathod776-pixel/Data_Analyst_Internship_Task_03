@@ -118,3 +118,13 @@ The objective is to transform cleaned retail transaction data into meaningful bu
 ## Author
 
 Data Analyst Internship – Task 03
+
+## 🚀 Live Project
+
+**Live Dashboard:**  
+https://dataanalystinternshiptask03-od9hzvmcenbbuxmdnhg42a.streamlit.app/
+
+**GitHub Repository:**  
+https://github.com/nisharathod776-pixel/Data_Analyst_Internship_Task_03
+
+The interactive dashboard allows users to explore retail sales performance through KPI cards, monthly sales trends, category profitability, regional performance, filters, and transaction-level data.
